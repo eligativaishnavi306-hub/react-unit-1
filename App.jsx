@@ -7,9 +7,9 @@ const App = () => {
 
   return (
     <div>
-      <h1>{yourName}</h1>
-      <h2>{yourAim}</h2>
-      <p>{funFact}</p>
+      <h1 style ={{ color: 'blue '}}>{yourName}</h1>
+      <h2 style = {{ color: 'green'}}>{yourAim}</h2>
+      <p style = {{ color: 'purple'}}>{funFact}</p>
     </div>
   )
 }
